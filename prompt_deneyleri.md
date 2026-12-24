@@ -24,9 +24,9 @@ Konu: "Hesabınız askıya alınacak"
 
 | E-posta | Temel Prompt Sonucu | İyileştirilmiş Prompt Sonucu |
 |---|---|---|
-| 1 | (YZ'den aldığın cevabı yaz) | (YZ'den aldığın cevabı yaz) |
-| 2 | ... | ... |
-| 3 | ... | ... |
+| 1 | Muhtemelen spam. | **SPAM** – Kısa bağlantı (bit.ly), para ödülü vaadi ve aciliyet dili içeriyor. |
+| 2 | Spam değil. | **NORMAL** – Gönderici ders bağlamında, tehdit veya ödül vaadi yok, ek açıklaması tutarlı. |
+| 3 | Spam olabilir. | **ŞÜPHELİ** – Hesap askıya alma tehdidi ve doğrulama bağlantısı var; gönderici doğrulanamadığı için insan kontrolüne yönlendirilmeli. |
 
 ## Yorum
 İyileştirilmiş prompt daha yapılandırılmış ve gerekçeli cevap verdi. Temel prompt kısa ama yüzeysel kaldı. Kriterler verilince model daha tutarlı sonuç üretti.
