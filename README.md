@@ -11,4 +11,3 @@ Bu depo, bir üniversitenin spam tespit sistemi üzerine yapılan analizleri iç
 
 ## Öğrenci
 - Ad Soyad: İrem Naz Pençe
-- Öğrenci No: 26019909030
