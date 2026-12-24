@@ -1,10 +1,38 @@
 # Prompt Deneyleri
 
 ## Temel Prompt
-"Bu e-posta spam mi?"
+Aşağıdaki e-postayı incele. Sence bu e-posta spam mı yoksa normal mi?
+Kararını kısaca açıkla.
+
+E-posta:
+[Kurgusal e-posta içeriği]
 
 ## İyileştirilmiş Prompt
-"Bir üniversitenin e-posta sisteminde spam tespiti yapıyorsun. Aşağıdaki e-postayı şu kriterlere göre değerlendir: (1) şüpheli bağlantı var mı, (2) gönderici güvenilir mi, (3) aciliyet/tehdit dili var mı, (4) beklenmedik ek/ödül teklifi var mı. Sonucu 'SPAM / ŞÜPHELİ / NORMAL' olarak ve gerekçesiyle birlikte ver."
+Sen bir üniversitenin e-posta sisteminde görev yapan
+spam tespit asistanısın.
+
+Aşağıda verilen e-postayı dikkatlice incele ve
+aşağıdaki kriterlere göre değerlendir:
+
+1. Gönderen adresinde şüpheli bir durum var mı?
+2. E-posta içerisinde şüpheli bağlantılar bulunuyor mu?
+3. Aciliyet oluşturan veya tehdit içeren ifadeler var mı?
+4. Beklenmedik ödül, para veya hediye teklifleri var mı?
+5. E-posta içeriği kendi içerisinde tutarlı mı?
+
+Değerlendirme sırasında:
+- Bilmediğin gönderen bilgilerini güvenilir kabul etme.
+- Görmediğin bağlantıların veya eklerin güvenli olduğunu varsayma.
+- Tek bir şüpheli belirtiye dayanarak kesin karar verme.
+- Belirsiz durumlarda insan kontrolü öner.
+
+Sonucunu aşağıdaki üç kategoriden biriyle belirt:
+SPAM, ŞÜPHELİ veya NORMAL.
+
+Ardından kararının nedenlerini maddeler hâlinde açıkla.
+
+E-posta:
+[Kurgusal e-posta içeriği]
 
 ## Kurgusal E-posta Örnekleri
 
