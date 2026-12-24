@@ -10,5 +10,5 @@ Bu depo, bir üniversitenin spam tespit sistemi üzerine yapılan analizleri iç
 - [sonuc.md](sonuc.md) - Değerlendirme sorularının cevapları
 
 ## Öğrenci
-- Ad Soyad: (buraya kendi adını yaz)
-- Öğrenci No: (buraya numaranı yaz)
+- Ad Soyad: (İrem Naz Pençe)
+- Öğrenci No: (26019909030)
