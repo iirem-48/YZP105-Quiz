@@ -29,4 +29,4 @@ Konu: "Hesabınız askıya alınacak"
 | 3 | Spam olabilir. | **ŞÜPHELİ** – Hesap askıya alma tehdidi ve doğrulama bağlantısı var; gönderici doğrulanamadığı için insan kontrolüne yönlendirilmeli. |
 
 ## Yorum
-İyileştirilmiş prompt daha yapılandırılmış ve gerekçeli cevap verdi. Temel prompt kısa ama yüzeysel kaldı. Kriterler verilince model daha tutarlı sonuç üretti.
+Temel prompt çok kısa olduğu için model yüzeysel ve gerekçesiz cevaplar verdi; bazı durumlarda "olabilir" gibi belirsiz ifadeler kullandı. İyileştirilmiş promptta kriterler (bağlantı, gönderici, aciliyet, ödül) ve istenen çıktı formatı net verildiği için model daha tutarlı, gerekçeli ve sınıflandırması net cevaplar üretti. Özellikle 3. e-postada "ŞÜPHELİ" diyerek insan kontrolüne yönlendirme ihtiyacını doğru tespit etti.
